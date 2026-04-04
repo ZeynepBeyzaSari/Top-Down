@@ -1,0 +1,641 @@
+fileFormatVersion: 2
+guid: e1e946442b6f34a88becde2bb59978a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3583569474791324824
+    second: foresttile_0
+  - first:
+      213: -6752045783814884652
+    second: foresttile_1
+  - first:
+      213: 1117928649316384176
+    second: foresttile_2
+  - first:
+      213: -4432039837366692284
+    second: foresttile_3
+  - first:
+      213: 5917195347347952310
+    second: foresttile_4
+  - first:
+      213: -4175772500793934360
+    second: foresttile_5
+  - first:
+      213: -7541005121152528012
+    second: foresttile_6
+  - first:
+      213: -7407661967891318287
+    second: foresttile_7
+  - first:
+      213: -1349194183695988759
+    second: foresttile_8
+  - first:
+      213: -1299546890234622154
+    second: foresttile_9
+  - first:
+      213: -7488175516356245779
+    second: foresttile_10
+  - first:
+      213: 2692473432277097234
+    second: foresttile_11
+  - first:
+      213: 289347563384712709
+    second: foresttile_12
+  - first:
+      213: -1655511023249518841
+    second: foresttile_13
+  - first:
+      213: 788322000205359762
+    second: foresttile_14
+  - first:
+      213: -6577983494683600349
+    second: foresttile_15
+  - first:
+      213: -8776267077783315711
+    second: foresttile_16
+  - first:
+      213: 1062812027675127478
+    second: foresttile_17
+  - first:
+      213: 2415236560045351164
+    second: foresttile_18
+  - first:
+      213: -1345582095348503127
+    second: foresttile_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: foresttile_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 696
+        width: 124
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f61f5c2aa20c4b62bd9d251266dff9d
+      internalID: -3583569474791324824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_1
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 604
+        width: 170
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0380b81910426461da3454a24e7213e3
+      internalID: -6752045783814884652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_2
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 618
+        width: 156
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f179e1629d514ad680b43ab39c3d3ea
+      internalID: 1117928649316384176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_3
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 690
+        width: 107
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbcc18f172a7455e8d43c939b5449c7
+      internalID: -4432039837366692284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 490
+        width: 145
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c62692a09ad4030b4151dad4b89b29
+      internalID: 5917195347347952310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_5
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 372
+        width: 74
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8454c03889b0c4e60b1da323716c94f9
+      internalID: -4175772500793934360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_6
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 416
+        width: 122
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd9e04711e3b49298169a3c14753953
+      internalID: -7541005121152528012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_7
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 540
+        width: 38
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70a22b2a773146149eb62837151feb8
+      internalID: -7407661967891318287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 264
+        width: 169
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c19df53c8a2146f6a2258898405cb8c
+      internalID: -1349194183695988759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_9
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 372
+        width: 54
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6ba00d1cfb94425b362a905fd46b89
+      internalID: -1299546890234622154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_10
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 437
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de114f9374223459690f97f80334425d
+      internalID: -7488175516356245779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_11
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 213
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0a05d78920584a8698c877a573f73ac
+      internalID: 2692473432277097234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_12
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 246
+        width: 121
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6cb7a42026d541fbabfb22b343fcf5d
+      internalID: 289347563384712709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_13
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 246
+        width: 46
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc3d62bd800a4293862504e98dc0a8d
+      internalID: -1655511023249518841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_14
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 210
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b90508e6c586461188541799f86b973
+      internalID: 788322000205359762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_15
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 74
+        width: 124
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2347fcf8af1a84966b7ff971920a5027
+      internalID: -6577983494683600349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_16
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 51
+        width: 141
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6c23c85e682748978fb63b8ee77c60c
+      internalID: -8776267077783315711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_17
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 63
+        width: 117
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f8973195dae476883a239551fcf5e3
+      internalID: 1062812027675127478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_18
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 73
+        width: 46
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66f440eb01c1c433f9bdae4d563a02aa
+      internalID: 2415236560045351164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foresttile_19
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 77
+        width: 111
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9008c9b7e7e4439db543a426aa55836
+      internalID: -1345582095348503127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aea588aa5c42f4079aa70aef84e107cd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      foresttile_0: -3583569474791324824
+      foresttile_1: -6752045783814884652
+      foresttile_10: -7488175516356245779
+      foresttile_11: 2692473432277097234
+      foresttile_12: 289347563384712709
+      foresttile_13: -1655511023249518841
+      foresttile_14: 788322000205359762
+      foresttile_15: -6577983494683600349
+      foresttile_16: -8776267077783315711
+      foresttile_17: 1062812027675127478
+      foresttile_18: 2415236560045351164
+      foresttile_19: -1345582095348503127
+      foresttile_2: 1117928649316384176
+      foresttile_3: -4432039837366692284
+      foresttile_4: 5917195347347952310
+      foresttile_5: -4175772500793934360
+      foresttile_6: -7541005121152528012
+      foresttile_7: -7407661967891318287
+      foresttile_8: -1349194183695988759
+      foresttile_9: -1299546890234622154
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
