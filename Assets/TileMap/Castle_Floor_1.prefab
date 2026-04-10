@@ -18145,19 +18145,19 @@ Tilemap:
   - m_RefCount: 1281
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.83951235, g: 0.52167225, b: 0.5323957, a: 1}
+    m_Data: {r: 0.8782989, g: 0.52110505, b: 0.62862676, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.79752237, g: 0.38861454, b: 0.43412068, a: 1}
+    m_Data: {r: 0.7503768, g: 0.4077151, b: 0.4181161, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.9589056, g: 0.60710925, b: 0.6968244, a: 1}
+    m_Data: {r: 0.94835824, g: 0.63443613, b: 0.70892143, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.81319416, g: 0.53779626, b: 0.5706495, a: 1}
+    m_Data: {r: 0.7938223, g: 0.5105892, b: 0.5131315, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.9476053, g: 0.5244008, b: 0.53457713, a: 1}
+    m_Data: {r: 0.9990316, g: 0.42479792, b: 0.45183533, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.91493183, g: 0.6275689, b: 0.6661301, a: 1}
+    m_Data: {r: 0.8447963, g: 0.5472576, b: 0.5991646, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.7129316, g: 0.31840354, b: 0.42126763, a: 1}
+    m_Data: {r: 0.8009756, g: 0.34920198, b: 0.44889605, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18238,7 +18238,7 @@ TilemapRenderer:
   m_SortOrder: 0
   m_Mode: 0
   m_DetectChunkCullingBounds: 0
---- !u!114 &230429568087011243
+--- !u!114 &6197113680897086367
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
