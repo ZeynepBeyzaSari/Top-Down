@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 47137f5b667364a4eb79eb287be9ad6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4455096175642739551
+    second: Roofs kopya_0
+  - first:
+      213: -1376285416657143473
+    second: Roofs kopya_1
+  - first:
+      213: 1127665434489298715
+    second: Roofs kopya_2
+  - first:
+      213: -6561341604713502483
+    second: Roofs kopya_3
+  - first:
+      213: -331088399114458141
+    second: Roofs kopya_4
+  - first:
+      213: 3398880187636561874
+    second: Roofs kopya_5
+  - first:
+      213: -3645987061106416248
+    second: Roofs kopya_6
+  - first:
+      213: -3218617858605363915
+    second: Roofs kopya_7
+  - first:
+      213: -3255665693575971031
+    second: Roofs kopya_8
+  - first:
+      213: 1411862001349229915
+    second: Roofs kopya_9
+  - first:
+      213: -5851633529714834561
+    second: Roofs kopya_10
+  - first:
+      213: -9087031621307032395
+    second: Roofs kopya_11
+  - first:
+      213: 933868079577592774
+    second: Roofs kopya_12
+  - first:
+      213: -5027195150476656715
+    second: Roofs kopya_13
+  - first:
+      213: 6890005872287688584
+    second: Roofs kopya_14
+  - first:
+      213: -3024113245771278555
+    second: Roofs kopya_15
+  - first:
+      213: -8274965148359003766
+    second: Roofs kopya_16
+  - first:
+      213: 126325604536886668
+    second: Roofs kopya_17
+  - first:
+      213: 2704121070448919238
+    second: Roofs kopya_18
+  - first:
+      213: -8800209630678298493
+    second: Roofs kopya_19
+  - first:
+      213: 3314050853049999330
+    second: Roofs kopya_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Roofs kopya_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 301
+        width: 130
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53036d1e5ea3dd30800000000000000
+      internalID: 4455096175642739551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 301
+        width: 130
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49b99694b376ece0800000000000000
+      internalID: -1376285416657143473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 290
+        width: 98
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f9830fcb546af00800000000000000
+      internalID: 1127665434489298715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 185
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de86f01f29e61f4a0800000000000000
+      internalID: -6561341604713502483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 185
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eba78deadcb76bf0800000000000000
+      internalID: -331088399114458141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_5
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 223
+        width: 18
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7b03ac58f3b2f20800000000000000
+      internalID: 3398880187636561874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_6
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 232
+        width: 18
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885e41fc51ad66dc0800000000000000
+      internalID: -3645987061106416248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_7
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 263
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d491e4c1c2553d0800000000000000
+      internalID: -3218617858605363915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_8
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 223
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f7afa0d4d81d2d0800000000000000
+      internalID: -3255665693575971031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 114
+        width: 18
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dfa468201f79310800000000000000
+      internalID: 1411862001349229915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 114
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f730599de42dacea0800000000000000
+      internalID: -5851633529714834561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_11
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 114
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc9045b2e064e180800000000000000
+      internalID: -9087031621307032395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_12
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 147
+        width: 13
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c37c4e0214c5fc00800000000000000
+      internalID: 933868079577592774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 147
+        width: 13
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfb54755a0db3ab0800000000000000
+      internalID: -5027195150476656715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_14
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 156
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887201606d73e9f50800000000000000
+      internalID: 6890005872287688584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_15
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 156
+        width: 13
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527df3186013806d0800000000000000
+      internalID: -3024113245771278555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_16
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 123
+        width: 48
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f25b4a0b692d80800000000000000
+      internalID: -8274965148359003766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 113
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c852570d77cc0c100800000000000000
+      internalID: 126325604536886668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_18
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 108
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2c1c959c7f68520800000000000000
+      internalID: 2704121070448919238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_19
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 108
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380d27667ff5fd580800000000000000
+      internalID: -8800209630678298493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roofs kopya_20
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 108
+        width: 45
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef10a731bfddfd20800000000000000
+      internalID: 3314050853049999330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Roofs kopya_0: 4455096175642739551
+      Roofs kopya_1: -1376285416657143473
+      Roofs kopya_10: -5851633529714834561
+      Roofs kopya_11: -9087031621307032395
+      Roofs kopya_12: 933868079577592774
+      Roofs kopya_13: -5027195150476656715
+      Roofs kopya_14: 6890005872287688584
+      Roofs kopya_15: -3024113245771278555
+      Roofs kopya_16: -8274965148359003766
+      Roofs kopya_17: 126325604536886668
+      Roofs kopya_18: 2704121070448919238
+      Roofs kopya_19: -8800209630678298493
+      Roofs kopya_2: 1127665434489298715
+      Roofs kopya_20: 3314050853049999330
+      Roofs kopya_3: -6561341604713502483
+      Roofs kopya_4: -331088399114458141
+      Roofs kopya_5: 3398880187636561874
+      Roofs kopya_6: -3645987061106416248
+      Roofs kopya_7: -3218617858605363915
+      Roofs kopya_8: -3255665693575971031
+      Roofs kopya_9: 1411862001349229915
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
