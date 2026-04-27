@@ -42,22 +42,34 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Ground
-    uniqueID: 3753378185
+    uniqueID: 470574615
     locked: 0
-  - name: WalkInfront
+  - name: "\xD6n\xFCndenY\xFCr\xFC"
     uniqueID: 3901162283
     locked: 0
   - name: Collision
     uniqueID: 1385671357
     locked: 0
+  - name: "Arkas\u0131ndakiDekor"
+    uniqueID: 2746774013
+    locked: 0
+  - name: "Arkas\u0131ndakiDekor2"
+    uniqueID: 1885523853
+    locked: 0
   - name: Player
     uniqueID: 1631216135
     locked: 0
-  - name: WalkBehind
+  - name: "Arkas\u0131ndanY\xFCr\xFC"
     uniqueID: 2082469363
     locked: 0
-  - name: Decor
+  - name: "\xD6n\xFCndekiDekor"
     uniqueID: 2371670547
+    locked: 0
+  - name: "\xD6n\xFCndekiDekor2"
+    uniqueID: 2273130865
+    locked: 0
+  - name: Shadow
+    uniqueID: 2398285283
     locked: 0
   m_RenderingLayers:
   - Default
