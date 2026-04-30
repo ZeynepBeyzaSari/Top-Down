@@ -50,6 +50,9 @@ TagManager:
   - name: Collision
     uniqueID: 1385671357
     locked: 0
+  - name: Collision2
+    uniqueID: 1467655777
+    locked: 0
   - name: "Arkas\u0131ndakiDekor"
     uniqueID: 2746774013
     locked: 0
