@@ -1,52 +1,25 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Teleporter : MonoBehaviour
 {
-    [Header("Teleporter Sides")]
-    [SerializeField] private Collider2D sideA;
-    [SerializeField] private Collider2D sideB;
-
-    [Header("Settings")]
-    [SerializeField] private string playerTag = "Player";
-    [SerializeField] private float teleportCooldown = 0.5f;
-
-    private bool isCooldown = false;
+    [Tooltip("Gidilecek sahnenin tam adı (Örn: CastleScene)")]
+    public string sceneToLoad;
+    
+    [Tooltip("Diğer sahnede karakterin belireceği SpawnPoint'in ID'si")]
+    public string destinationSpawnId;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // 1. Check if the object is the player and if the teleporter is ready
-        if (isCooldown || !collision.CompareTag(playerTag)) return;
-
-        // 2. Determine which side was triggered and find the destination
-        Transform destination = null;
-
-        if (collision.IsTouching(sideA))
+        // Eğer trigger'a giren obje Player ise
+        if (collision.CompareTag("Player"))
         {
-            destination = sideB.transform;
+            // Hafızaya hedef noktayı yaz
+            TeleportManager.targetSpawnId = destinationSpawnId;
+            
+            // Yeni sahneyi yükle
+            SceneManager.LoadScene(sceneToLoad);
         }
-        else if (collision.IsTouching(sideB))
-        {
-            destination = sideA.transform;
-        }
-
-        // 3. Teleport the player if a valid destination was found
-        if (destination != null)
-        {
-            StartCoroutine(TeleportSequence(collision.transform, destination.position));
-        }
-    }
-
-    private IEnumerator TeleportSequence(Transform playerTransform, Vector3 destinationPos)
-    {
-        isCooldown = true;
-
-        // Move the player to the destination coordinates
-        playerTransform.position = destinationPos;
-
-        // Wait for the cooldown duration before allowing another teleport
-        yield return new WaitForSeconds(teleportCooldown);
-        
-        isCooldown = false;
     }
 }
