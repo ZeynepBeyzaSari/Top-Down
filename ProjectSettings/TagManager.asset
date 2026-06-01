@@ -51,6 +51,9 @@ TagManager:
   - name: "\xD6n\xFCndenY\xFCr\xFC"
     uniqueID: 3901162283
     locked: 0
+  - name: Duvar
+    uniqueID: 3507970569
+    locked: 0
   - name: Collision
     uniqueID: 1385671357
     locked: 0
