@@ -5,7 +5,12 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Hareket Ayarları")]
     [SerializeField] private float moveSpeed = 5f;
+    
+    [Header("Ses Ayarları")]
+    [SerializeField] private AudioSource footstepAudio;
+
     private Rigidbody2D rb;
     private Vector2 moveInput;
     private Animator animator;
@@ -21,6 +26,19 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         rb.linearVelocity = moveInput * moveSpeed;
+
+        // Yürüme Sesi Kontrolü
+        if (moveInput.magnitude > 0) // Eğer bir hareket girdisi varsa (oyuncu tuşa basıyorsa)
+        {
+            if (!footstepAudio.isPlaying) // Ses zaten çalmıyorsa başlat
+            {
+                footstepAudio.Play();
+            }
+        }
+        else // Eğer hareket girdisi yoksa (oyuncu duruyorsa)
+        {
+            footstepAudio.Stop(); // Sesi durdur
+        }
     }
 
     public void Move(InputAction.CallbackContext context)
