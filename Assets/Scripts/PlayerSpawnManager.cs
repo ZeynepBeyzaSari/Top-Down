@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Cinemachine;
 
 public class PlayerSpawnManager : MonoBehaviour
 {
@@ -10,12 +11,18 @@ public class PlayerSpawnManager : MonoBehaviour
         if (instance == null)
         {
             instance = this;
-            // Eğer karakterin sahneler arası gitmesini istiyorsan burayı açabilirsin:
+            
+            if (transform.parent != null)
+            {
+                transform.SetParent(null);
+            }
+            
+            // BURASI ÇOK ÖNEMLİ: Önünde // işareti OLMAMALI!
             DontDestroyOnLoad(gameObject); 
         }
         else if (instance != this)
         {
-            // EĞER SAHNEDE ZATEN BİR OYUNCU VARSA VE BU YENİ DOĞAN BİR KOPYAYSA, KENDİNİ YOK ET!
+            gameObject.SetActive(false);
             Destroy(gameObject);
             return;
         }
@@ -35,9 +42,9 @@ public class PlayerSpawnManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Kendini yok eden kopya objelerin bu kodu çalıştırmasını engelle
         if (instance != this) return;
 
+        // 1. Işınlanma Noktasını Bul ve Karakteri Taşı
         if (!string.IsNullOrEmpty(TeleportManager.targetSpawnId))
         {
             SpawnPoint[] spawnPoints = FindObjectsByType<SpawnPoint>(FindObjectsSortMode.None);
@@ -47,8 +54,27 @@ public class PlayerSpawnManager : MonoBehaviour
                 if (sp.spawnId == TeleportManager.targetSpawnId)
                 {
                     transform.position = sp.transform.position;
-                    TeleportManager.targetSpawnId = ""; // Hafızayı temizle
+                    TeleportManager.targetSpawnId = ""; 
                     break;
+                }
+            }
+        }
+
+        // 2. Kameranın Bizi Yeniden Takip Etmesini Sağla
+        GameObject camObj = GameObject.FindWithTag("MainCamera"); 
+        
+        if (camObj != null)
+        {
+            var cinemachineBrain = camObj.GetComponent<CinemachineBrain>();
+            if(cinemachineBrain != null)
+            {
+                // Cinemachine 2.x versiyonu için sahnede Virtual Camera'yı buluyoruz
+                var vCam = Object.FindFirstObjectByType<CinemachineVirtualCamera>();
+                if(vCam != null)
+                {
+                    vCam.Follow = transform;
+                    // Eğer top-down oyununda kameranın dönüşü de karaktere kilitliyse alttakini de açabilirsin:
+                    // vCam.LookAt = transform; 
                 }
             }
         }

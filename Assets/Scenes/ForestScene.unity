@@ -356,6 +356,7 @@ GameObject:
   - component: {fileID: 147684533}
   - component: {fileID: 147684532}
   - component: {fileID: 147684539}
+  - component: {fileID: 147684540}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -629,7 +630,7 @@ Transform:
   m_GameObject: {fileID: 147684531}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.21, y: -940.1, z: 0}
+  m_LocalPosition: {x: 1.5023394, y: -939.5521, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -732,6 +733,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &147684540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 147684531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7496143794504f2a8c20bf13859bb1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpawnManager
 --- !u!1 &184956579
 GameObject:
   m_ObjectHideFlags: 0
@@ -8670,7 +8683,7 @@ Transform:
   m_GameObject: {fileID: 397178482}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 34.34348, y: -78.957886, z: -10}
+  m_LocalPosition: {x: 34.344185, y: -78.54755, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -588265,6 +588278,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -51, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 270
+      m_TileSpriteIndex: 278
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 0, y: -49, z: 0}
     second:
       serializedVersion: 2
@@ -594117,7 +594140,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 78746cd1398de5c408c5d17980956785, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: cad11590c8ddcd3489b7c256ed71a8b3, type: 2}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: ab2eaece46c15d7419e213bedcbc41a3, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 4871c629cc43db34ab22ee4b586486c4, type: 2}
@@ -595018,7 +595041,7 @@ Tilemap:
     m_Data: {fileID: -1819006479, guid: 090d7c74eda766148becb4e9993dded4, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 5988592372020549448, guid: 7f7fcf3ef81ae6c4696b5afb73896844, type: 3}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: -4354885203342741706, guid: 7f7fcf3ef81ae6c4696b5afb73896844, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 8857872619646109722, guid: 7f7fcf3ef81ae6c4696b5afb73896844, type: 3}
@@ -595347,7 +595370,7 @@ Tilemap:
   - m_RefCount: 1
     m_Data: {fileID: -627854684, guid: 6e1003ed3e89384478862d1578580347, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 610
+  - m_RefCount: 611
     m_Data:
       e00: 1
       e01: 0
@@ -595366,7 +595389,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 610
+  - m_RefCount: 611
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -634694,7 +634717,7 @@ Transform:
   m_GameObject: {fileID: 2112153826}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 43.209995, y: -79.099976, z: 0.08039093}
+  m_LocalPosition: {x: 42.502335, y: -78.552124, z: 0.08039093}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
