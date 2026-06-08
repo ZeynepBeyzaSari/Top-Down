@@ -3,6 +3,24 @@ using UnityEngine.SceneManagement;
 
 public class PlayerSpawnManager : MonoBehaviour
 {
+    private static PlayerSpawnManager instance;
+
+    private void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            // Eğer karakterin sahneler arası gitmesini istiyorsan burayı açabilirsin:
+            DontDestroyOnLoad(gameObject); 
+        }
+        else if (instance != this)
+        {
+            // EĞER SAHNEDE ZATEN BİR OYUNCU VARSA VE BU YENİ DOĞAN BİR KOPYAYSA, KENDİNİ YOK ET!
+            Destroy(gameObject);
+            return;
+        }
+    }
+
     private void OnEnable()
     {
         // Sahne yüklendiğinde çalışacak olayı dinlemeye başla
@@ -17,22 +35,19 @@ public class PlayerSpawnManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Eğer gidilecek belirli bir nokta varsa
+        // Kendini yok eden kopya objelerin bu kodu çalıştırmasını engelle
+        if (instance != this) return;
+
         if (!string.IsNullOrEmpty(TeleportManager.targetSpawnId))
         {
-            // Sahnedeki tüm SpawnPoint objelerini bul
             SpawnPoint[] spawnPoints = FindObjectsByType<SpawnPoint>(FindObjectsSortMode.None);
             
             foreach (SpawnPoint sp in spawnPoints)
             {
-                // Sahnedeki SpawnPoint ID'si, hafızadaki hedef ID ile eşleşiyorsa
                 if (sp.spawnId == TeleportManager.targetSpawnId)
                 {
-                    // Karakterin pozisyonunu o noktanın pozisyonuna eşitle
                     transform.position = sp.transform.position;
-                    
-                    // İşimiz bittiği için hafızayı temizle (opsiyonel ama güvenli)
-                    TeleportManager.targetSpawnId = ""; 
+                    TeleportManager.targetSpawnId = ""; // Hafızayı temizle
                     break;
                 }
             }
