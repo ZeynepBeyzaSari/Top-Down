@@ -18,7 +18,7 @@ PrefabInstance:
       objectReference: {fileID: 1708141900530535132, guid: 4f9e04cd1dd4548e2a8eebe25a6e19c6, type: 3}
     - target: {fileID: 3463230320344527297, guid: 9a8f5fc0cd0484e4797a97777d78a239, type: 3}
       propertyPath: m_SortingLayerID
-      value: 1385671357
+      value: -1548193283
       objectReference: {fileID: 0}
     - target: {fileID: 3613693477273033643, guid: 9a8f5fc0cd0484e4797a97777d78a239, type: 3}
       propertyPath: m_Sprite
@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5969668777347238662, guid: 9a8f5fc0cd0484e4797a97777d78a239, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 100
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 5969668777347238662, guid: 9a8f5fc0cd0484e4797a97777d78a239, type: 3}
       propertyPath: m_LocalScale.x

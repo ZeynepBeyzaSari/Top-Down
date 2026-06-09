@@ -40282,6 +40282,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1264318656258852247, guid: 0d84f4d3be90e460d9a49473b3264d6f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5492601650398723300, guid: 0d84f4d3be90e460d9a49473b3264d6f, type: 3}
       propertyPath: m_Pivot.x
       value: 0
