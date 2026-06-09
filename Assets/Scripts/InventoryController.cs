@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 public class InventoryController : MonoBehaviour
 {
+    public static InventoryController Instance { get; private set; }
     private ItemDictionary itemDictionary;
 
     public GameObject inventoryPanel;
@@ -10,21 +11,25 @@ public class InventoryController : MonoBehaviour
     public int slotCount;
     public GameObject[] itemPrefabs;
 
+    private void Awake()
+    {
+        // Eğer sahnede halihazırda bir InventoryController varsa, bu yeni geleni yok et
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+        
+        // Bu scriptin bağlı olduğu ana objeyi (ve içindeki tüm UI'ı) sahneler arası taşır
+        DontDestroyOnLoad(gameObject);
+    }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         itemDictionary = FindObjectOfType<ItemDictionary>();
-
-        /*for(int i = 0; i< slotCount; i++)
-        {
-            Slot slot = Instantiate(slotPrefab, inventoryPanel.transform).GetComponent<Slot>();
-            if (i < itemPrefabs.Length)
-            {
-                GameObject item = Instantiate(itemPrefabs[i], slot.transform);
-                item.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-                slot.currentItem = item;
-            }
-        }*/
     }
 
     public bool AddItem(GameObject itemPrefab)

@@ -14,7 +14,11 @@ public class ItemDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
     public void OnBeginDrag(PointerEventData eventData)
     {
         originalParent = transform.parent;
-        transform.SetParent(transform.root);
+        
+        //transform.SetParent(transform.root);
+        transform.SetParent(GetComponentInParent<Canvas>().transform);
+        transform.SetAsLastSibling();
+
         canvasGroup.blocksRaycasts = false;
         canvasGroup.alpha = 0.6f;
     }
