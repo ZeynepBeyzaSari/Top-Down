@@ -60,14 +60,14 @@ TagManager:
   - name: Collision2
     uniqueID: 1467655777
     locked: 0
-  - name: Player
-    uniqueID: 1631216135
-    locked: 0
   - name: "Arkas\u0131ndakiDekor"
     uniqueID: 2746774013
     locked: 0
   - name: "Arkas\u0131ndakiDekor2"
     uniqueID: 1885523853
+    locked: 0
+  - name: Player
+    uniqueID: 1631216135
     locked: 0
   - name: "Arkas\u0131ndanY\xFCr\xFC"
     uniqueID: 2082469363
